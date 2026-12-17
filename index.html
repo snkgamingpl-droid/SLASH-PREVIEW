@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SLASH Digital — developer utilities, Python scripts and CLI tools." />
+  <title>SLASH Digital — Developer Utilities &amp; CLI Tools</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .grad-text {
+      background: linear-gradient(90deg, #6d28d9, #0891b2, #d97706);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .page-view { display: none; }
+    .page-view.active { display: block; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen flex flex-col">
+
+  <header class="bg-white/95 backdrop-blur border-b border-slate-200 sticky top-0 z-40">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#home" data-route="home" class="flex items-center gap-2.5 font-extrabold text-xl tracking-tight text-slate-900">
+        <span class="w-9 h-9 rounded-xl bg-slate-900 text-white flex items-center justify-center text-sm font-black shadow-sm">S</span>
+        <span>SLASH <span class="text-violet-600">Digital</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#home" data-route="home" class="nav-link hover:text-slate-900 transition">Home</a>
+        <a href="#pricing" data-route="pricing" class="nav-link hover:text-slate-900 transition">Pricing</a>
+        <a href="#contact" data-route="contact" class="nav-link hover:text-slate-900 transition">Contact</a>
+        <a href="#privacy" data-route="privacy" class="nav-link hover:text-slate-900 transition">Privacy</a>
+        <a href="#refund" data-route="refund" class="nav-link hover:text-slate-900 transition">Refunds</a>
+        <a href="#terms" data-route="terms" class="nav-link hover:text-slate-900 transition">Terms</a>
+      </nav>
+      <button id="menuBtn" aria-label="Toggle menu" aria-expanded="false" class="md:hidden p-2 rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-100">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 py-3 space-y-2 text-sm font-medium text-slate-700">
+      <a href="#home" data-route="home" class="block py-2 hover:text-violet-600">Home</a>
+      <a href="#pricing" data-route="pricing" class="block py-2 hover:text-violet-600">Pricing</a>
+      <a href="#contact" data-route="contact" class="block py-2 hover:text-violet-600">Contact Us</a>
+      <a href="#privacy" data-route="privacy" class="block py-2 hover:text-violet-600">Privacy Policy</a>
+      <a href="#refund" data-route="refund" class="block py-2 hover:text-violet-600">Refund &amp; Cancellation Policy</a>
+      <a href="#terms" data-route="terms" class="block py-2 hover:text-violet-600">Terms &amp; Conditions</a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <section id="view-home" class="page-view active">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 pt-14 pb-16 sm:pt-20 sm:pb-20">
+        <div class="max-w-2xl">
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-violet-100 text-violet-700 text-xs font-semibold mb-5">Digital Software &amp; CLI Utilities</span>
+          <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight">Clean, lightweight tools for <span class="grad-text">modern workflows.</span></h1>
+          <p class="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed">SLASH Digital builds mobile-friendly Python utilities, terminal UI templates, file formatters, and developer helper scripts with instant digital access and automatic pay-as-you-go INR pricing starting at ₹1 for 4 units.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#pricing" data-route="pricing" class="px-6 py-3 rounded-xl bg-slate-900 text-white font-semibold text-sm hover:bg-slate-800 transition shadow-sm">Calculate Pricing</a>
+            <a href="#contact" data-route="contact" class="px-6 py-3 rounded-xl bg-white border border-slate-300 text-slate-800 font-semibold text-sm hover:bg-slate-100 transition">Contact Support</a>
+          </div>
+        </div>
+        <div class="mt-16 grid sm:grid-cols-3 gap-6">
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <div class="w-10 h-10 rounded-xl bg-violet-50 text-violet-600 flex items-center justify-center font-bold mb-4">⚡</div>
+            <h3 class="font-bold text-slate-900 mb-1.5">Instant Digital Delivery</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Access your purchased scripts, templates, and outputs immediately after payment verification.</p>
+          </div>
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <div class="w-10 h-10 rounded-xl bg-cyan-50 text-cyan-700 flex items-center justify-center font-bold mb-4">📱</div>
+            <h3 class="font-bold text-slate-900 mb-1.5">Mobile &amp; Termux Ready</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Designed to run smoothly on Android Termux, Linux, and desktop Python environments.</p>
+          </div>
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+            <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center font-bold mb-4">🔒</div>
+            <h3 class="font-bold text-slate-900 mb-1.5">Starts at ₹1 / 4 Units</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Minimum 4 units for ₹1 (4 → ₹1, 8 → ₹2, 12 → ₹3, 16 → ₹4...) scaling up automatically with no cap.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-pricing" class="page-view">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-14 sm:py-16">
+        <div class="text-center max-w-xl mx-auto mb-12">
+          <h2 class="text-3xl font-extrabold tracking-tight text-slate-900">Auto-Scaling Pay-As-You-Go</h2>
+          <p class="mt-3 text-slate-600 text-sm sm:text-base">Starts at <strong>4 units = ₹1</strong> — as quantity grows, payment increases automatically with no upper limit.</p>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto">
+          <div class="bg-white rounded-2xl border-2 border-violet-600 p-7 shadow-sm relative">
+            <span class="absolute -top-3 left-6 px-3 py-0.5 rounded-full bg-violet-600 text-white text-xs font-semibold">Starts at ₹1 / 4 Units</span>
+            <h3 class="text-lg font-bold text-slate-900">Usage-Based Utility Pass</h3>
+            <p class="text-sm text-slate-500 mt-1">Minimum 4 units (₹1) · scales up automatically</p>
+            <div class="mt-5 flex items-baseline gap-2">
+              <span id="calcPrice" class="text-4xl font-extrabold text-slate-900">₹1</span>
+              <span id="calcUnitLabel" class="text-sm text-slate-500">for 4 units</span>
+            </div>
+            <p id="calcFormula" class="mt-1 text-xs font-medium text-violet-700">4 units = ₹1 · Next tier starts at 5 units (₹2)</p>
+            <div class="mt-5">
+              <div class="flex items-center justify-between text-xs font-semibold text-slate-600 mb-1.5">
+                <label for="qtyInput">Quantity (min 4, no upper limit)</label>
+                <span id="tierBadge" class="text-violet-600">Tier 1</span>
+              </div>
+              <input id="qtySlider" aria-label="Quantity slider" type="range" min="4" max="100" step="1" value="4" class="w-full accent-violet-600 cursor-pointer mb-3" />
+              <div class="flex items-center gap-2">
+                <button id="decBtn" type="button" class="w-10 h-10 rounded-xl border border-slate-300 text-slate-700 font-bold hover:bg-slate-100">−4</button>
+                <input id="qtyInput" type="number" min="4" step="1" value="4" class="flex-1 text-center py-2 rounded-xl border border-slate-300 font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-violet-500" />
+                <button id="incBtn" type="button" class="w-10 h-10 rounded-xl border border-slate-300 text-slate-700 font-bold hover:bg-slate-100">+4</button>
+              </div>
+              <div class="mt-2.5 flex flex-wrap gap-2">
+                <button type="button" data-qty="4" class="quick-qty px-3 py-1 rounded-lg bg-slate-100 hover:bg-violet-100 hover:text-violet-700 text-xs font-semibold text-slate-700 transition">4 (₹1)</button>
+                <button type="button" data-qty="8" class="quick-qty px-3 py-1 rounded-lg bg-slate-100 hover:bg-violet-100 hover:text-violet-700 text-xs font-semibold text-slate-700 transition">8 (₹2)</button>
+                <button type="button" data-qty="12" class="quick-qty px-3 py-1 rounded-lg bg-slate-100 hover:bg-violet-100 hover:text-violet-700 text-xs font-semibold text-slate-700 transition">12 (₹3)</button>
+                <button type="button" data-qty="16" class="quick-qty px-3 py-1 rounded-lg bg-slate-100 hover:bg-violet-100 hover:text-violet-700 text-xs font-semibold text-slate-700 transition">16 (₹4)</button>
+                <button type="button" data-qty="40" class="quick-qty px-3 py-1 rounded-lg bg-slate-100 hover:bg-violet-100 hover:text-violet-700 text-xs font-semibold text-slate-700 transition">40 (₹10)</button>
+              </div>
+            </div>
+            <button id="selectDynamicBtn" type="button" class="mt-6 w-full py-3 rounded-xl bg-violet-600 text-white font-semibold text-sm hover:bg-violet-700 transition">Get Started — ₹1</button>
+          </div>
+          <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-sm flex flex-col justify-between">
+            <div>
+              <h3 class="text-lg font-bold text-slate-900">Custom Script / UI Setup</h3>
+              <p class="text-sm text-slate-500 mt-1">Tailored Python &amp; web templates</p>
+              <div class="mt-5 flex items-baseline gap-1"><span class="text-4xl font-extrabold text-slate-900">₹99</span><span class="text-sm text-slate-500">/ project</span></div>
+              <ul class="mt-6 space-y-2.5 text-sm text-slate-700">
+                <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> Custom terminal UI design</li>
+                <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> File converter / formatter setup</li>
+                <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> Setup guide &amp; basic support</li>
+                <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> Delivered within 24–48 hours</li>
+              </ul>
+            </div>
+            <button data-plan="Custom Script / UI Setup (₹99)" class="select-plan-btn mt-7 w-full py-3 rounded-xl bg-slate-900 text-white font-semibold text-sm hover:bg-slate-800 transition">Request Custom Setup</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-contact" class="page-view">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 py-14 sm:py-16">
+        <h2 class="text-3xl font-extrabold tracking-tight text-slate-900">Contact Us</h2>
+        <p class="mt-2 text-sm sm:text-base text-slate-600">Have a question about a purchase, digital delivery, or refund? Reach out directly.</p>
+        <div class="mt-8 grid md:grid-cols-2 gap-8">
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5 text-sm">
+            <div><p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Business Name</p><p class="mt-1 font-semibold text-slate-900">SLASH Digital</p></div>
+            <div><p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Support Email</p><p class="mt-1 font-semibold text-slate-900">snkgamingpl@gmail.com</p><p class="text-xs text-slate-500 mt-0.5">(Replace with your real support email before going live)</p></div>
+            <div><p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Instagram Support</p><p class="mt-1 font-semibold text-slate-900">@sushansly</p></div>
+            <div><p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Operating Region</p><p class="mt-1 font-semibold text-slate-900">India</p></div>
+            <div><p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Support Hours</p><p class="mt-1 text-slate-700">Monday – Saturday, 10:00 AM – 7:00 PM IST</p></div>
+          </div>
+          <form id="contactForm" class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+            <div><label for="cName" class="block text-xs font-semibold text-slate-700 mb-1">Full Name</label><input id="cName" type="text" required placeholder="Your name" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-violet-500" /></div>
+            <div><label for="cEmail" class="block text-xs font-semibold text-slate-700 mb-1">Email Address</label><input id="cEmail" type="email" required placeholder="you@example.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-violet-500" /></div>
+            <div><label for="cMsg" class="block text-xs font-semibold text-slate-700 mb-1">Message</label><textarea id="cMsg" rows="4" required placeholder="How can we help?" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-violet-500"></textarea></div>
+            <button type="submit" class="w-full py-2.5 rounded-xl bg-slate-900 text-white font-semibold text-sm hover:bg-slate-800 transition">Send Message</button>
+            <p id="contactStatus" class="text-xs text-slate-500" role="status">This demo form opens your email app; it does not store or send data to a server.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-privacy" class="page-view">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 py-14 sm:py-16">
+        <h2 class="text-3xl font-extrabold tracking-tight text-slate-900">Privacy Policy</h2>
+        <p class="text-xs text-slate-500 mt-1">Last updated: December 2026</p>
+        <div class="mt-6 bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-5 text-sm text-slate-700 leading-relaxed">
+          <p>SLASH Digital respects your privacy. This policy explains what information we collect when you visit our website or purchase our digital utilities.</p>
+          <div><h3 class="font-bold text-slate-900 mb-1">1. Information We Collect</h3><p>We collect only the details necessary to process orders and provide customer support, such as your name, email address, and payment reference IDs generated by our payment partner.</p></div>
+          <div><h3 class="font-bold text-slate-900 mb-1">2. Payment Security</h3><p>Payments, if enabled, should be processed through an authorized payment gateway. We do not ask for or store your UPI PIN, card CVV, or bank login credentials.</p></div>
+          <div><h3 class="font-bold text-slate-900 mb-1">3. Data Sharing</h3><p>We do not sell, rent, or trade personal information. Data may be shared with service providers needed to operate the service or where required by applicable law.</p></div>
+          <div><h3 class="font-bold text-slate-900 mb-1">4. Contact</h3><p>For privacy-related questions or data deletion requests, contact us via the <a href="#contact" data-route="contact" class="text-violet-600 font-semibold hover:underline">Contact Us</a> page.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-refund" class="page-view">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 py-14 sm:py-16">
+        <h2 class="text-3xl font-extrabold tracking-tight text-slate-900">Refund &amp; Cancellation Policy</h2>
+        <p class="text-xs text-slate-500 mt-1">Last updated: December 2026</p>
+        <div class="mt-6 bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-5 text-sm text-slate-700 leading-relaxed">
+          <div><h3 class="font-bold text-slate-900 mb-1">1. Digital Products</h3><p>Because products and utility passes are delivered digitally, completed orders may be non-refundable after delivery, subject to applicable consumer law and the circumstances of the purchase.</p></div>
+          <div><h3 class="font-bold text-slate-900 mb-1">2. Failed or Duplicate Payments</h3><p>If an amount is deducted without successful delivery, or if you are charged twice, contact support with your transaction reference. Verified refunds will be handled through the original payment method within the timeline communicated by the payment provider.</p></div>
+          <div><h3 class="font-bold text-slate-900 mb-1">3. Cancellations</h3><p>Custom setup requests may be cancelled before work begins. Once work or digital delivery has started, cancellation eligibility will be assessed under applicable law and the agreed project scope.</p></div>
+          <div><h3 class="font-bold text-slate-900 mb-1">4. Requesting a Refund</h3><p>To submit a refund request, share your transaction reference through our <a href="#contact" data-route="contact" class="text-violet-600 font-semibold hover:underline">Contact Us</a> page.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-terms" class="page-view">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 py-14 sm:py-16">
+        <h2 class="text-3xl font-extrabold tracking-tight text-slate-900">Terms &amp; Conditions</h2>
+        <p class="text-xs text-slate-500 mt-1">Last updated: December 2026</p>
+        <div class="mt-6 bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-5 text-sm text-slate-700 leading-relaxed">
+          <div><h3 class="font-bold text-slate-900 mb-1">1. Acceptance of Terms</h3><p>By accessing this website or purchasing utilities from SLASH Digital, you agree to comply with these Terms &amp; Conditions and all applicable laws.</p></div>
+          <div><h3 class="font-bold text-slate-900 mb-1">2. Permitted Use</h3><p>Digital tools and scripts provided by SLASH Digital are intended for lawful personal or business productivity use. Users are responsible for complying with the terms of third-party platforms they interact with.</p></div>
+          <div><h3 class="font-bold text-slate-900 mb-1">3. Intellectual Property</h3><p>Unless otherwise stated, website content, original templates, and software supplied by SLASH Digital remain the intellectual property of their respective owners. Purchases grant only the usage rights stated at the time of sale.</p></div>
+          <div><h3 class="font-bold text-slate-900 mb-1">4. Availability and Changes</h3><p>Features, pricing, and availability may change. Any material change to an order will be communicated before payment is taken.</p></div>
+          <div><h3 class="font-bold text-slate-900 mb-1">5. Limitation of Liability</h3><p>To the extent permitted by applicable law, SLASH Digital is not responsible for indirect losses arising from misuse, unsupported environments, or third-party service interruptions.</p></div>
+          <div><h3 class="font-bold text-slate-900 mb-1">6. Contact</h3><p>For questions about these terms, use the <a href="#contact" data-route="contact" class="text-violet-600 font-semibold hover:underline">Contact Us</a> page.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-white border-t border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row gap-2 justify-between text-xs text-slate-500">
+      <span>© <span id="year"></span> SLASH Digital. All rights reserved.</span>
+      <span>Developer utilities &amp; CLI tools</span>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const routes = ['home', 'pricing', 'contact', 'privacy', 'refund', 'terms'];
+
+      function showRoute(route) {
+        const page = routes.includes(route) ? route : 'home';
+        document.querySelectorAll('.page-view').forEach(section => section.classList.remove('active'));
+        document.getElementById(`view-${page}`).classList.add('active');
+        document.querySelectorAll('[data-route]').forEach(link => {
+          if (link.dataset.route === page) link.setAttribute('aria-current', 'page');
+          else link.removeAttribute('aria-current');
+        });
+        document.getElementById('mobileMenu').classList.add('hidden');
+        document.getElementById('menuBtn').setAttribute('aria-expanded', 'false');
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      }
+
+      document.addEventListener('click', event => {
+        const routeLink = event.target.closest('[data-route]');
+        if (routeLink) {
+          const route = routeLink.dataset.route;
+          if (window.location.hash !== `#${route}`) window.location.hash = route;
+          showRoute(route);
+        }
+      });
+
+      window.addEventListener('hashchange', () => showRoute(window.location.hash.slice(1)));
+      showRoute(window.location.hash.slice(1) || 'home');
+
+      const menuBtn = document.getElementById('menuBtn');
+      menuBtn.addEventListener('click', () => {
+        const menu = document.getElementById('mobileMenu');
+        const opening = menu.classList.contains('hidden');
+        menu.classList.toggle('hidden');
+        menuBtn.setAttribute('aria-expanded', String(opening));
+      });
+
+      const qtyInput = document.getElementById('qtyInput');
+      const qtySlider = document.getElementById('qtySlider');
+      const priceEl = document.getElementById('calcPrice');
+      const unitLabel = document.getElementById('calcUnitLabel');
+      const formulaEl = document.getElementById('calcFormula');
+      const tierBadge = document.getElementById('tierBadge');
+      const selectBtn = document.getElementById('selectDynamicBtn');
+
+      function updateQuantity(rawValue) {
+        let quantity = Number.parseInt(rawValue, 10);
+        if (!Number.isFinite(quantity)) quantity = 4;
+        quantity = Math.max(4, quantity);
+        const price = Math.ceil(quantity / 4);
+        const tier = price;
+        qtyInput.value = quantity;
+        qtySlider.value = Math.min(100, quantity);
+        priceEl.textContent = `₹${price}`;
+        unitLabel.textContent = `for ${quantity} units`;
+        formulaEl.textContent = `${quantity} units = ₹${price} · Next tier starts at ${quantity + 1} units (₹${price + 1})`;
+        tierBadge.textContent = `Tier ${tier}`;
+        selectBtn.textContent = `Get Started — ₹${price}`;
+        selectBtn.dataset.quantity = quantity;
+        selectBtn.dataset.price = price;
+      }
+
+      qtyInput.addEventListener('input', () => updateQuantity(qtyInput.value));
+      qtyInput.addEventListener('change', () => updateQuantity(qtyInput.value));
+      qtySlider.addEventListener('input', () => updateQuantity(qtySlider.value));
+      document.getElementById('decBtn').addEventListener('click', () => updateQuantity(Number(qtyInput.value) - 4));
+      document.getElementById('incBtn').addEventListener('click', () => updateQuantity(Number(qtyInput.value) + 4));
+      document.querySelectorAll('.quick-qty').forEach(button => {
+        button.addEventListener('click', () => updateQuantity(button.dataset.qty));
+      });
+      updateQuantity(4);
+
+      function openContactWithMessage(message) {
+        showRoute('contact');
+        if (window.location.hash !== '#contact') window.location.hash = 'contact';
+        document.getElementById('cMsg').value = message;
+        document.getElementById('cName').focus();
+      }
+
+      selectBtn.addEventListener('click', () => {
+        const quantity = selectBtn.dataset.quantity;
+        const price = selectBtn.dataset.price;
+        openContactWithMessage(`I am interested in the Usage-Based Utility Pass for ${quantity} units at ₹${price}. Please share the next steps.`);
+      });
+
+      document.querySelectorAll('.select-plan-btn').forEach(button => {
+        button.addEventListener('click', () => openContactWithMessage(`I am interested in: ${button.dataset.plan}. Please share the next steps.`));
+      });
+
+      document.getElementById('contactForm').addEventListener('submit', event => {
+        event.preventDefault();
+        const name = document.getElementById('cName').value.trim();
+        const email = document.getElementById('cEmail').value.trim();
+        const message = document.getElementById('cMsg').value.trim();
+        const recipient = 'snkgamingpl@gmail.com';
+        const subject = encodeURIComponent('SLASH Digital support request');
+        const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+        document.getElementById('contactStatus').textContent = 'Opening your email app. Replace the example support email before publishing.';
+        window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
+      });
+
+      document.getElementById('year').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
